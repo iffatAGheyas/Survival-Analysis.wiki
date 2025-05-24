@@ -1,3 +1,2 @@
-Welcome to the Survival-Analysis wiki!
 
-![image](https://github.com/user-attachments/assets/0f4bedc8-a392-4a21-a291-cd16f47d1744)
+![image](https://github.com/user-attachments/assets/a8615816-332e-4b58-9e9b-500fac02c332)
