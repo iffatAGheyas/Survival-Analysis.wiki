@@ -1,7 +1,10 @@
 ## 📘 Survival Analysis  
 *by Dr. Iffat Gheyas*
 ![image](https://github.com/user-attachments/assets/b72490c1-8e2a-4a87-a079-cbdfc75a406a)
-aaaaaaaaaa
+![image](https://github.com/user-attachments/assets/5f463b8a-25e5-4293-ad66-625e264a0564)
+![image](https://github.com/user-attachments/assets/ce3b0229-9e08-4fd5-a029-fb7914da63e3)
+![image](https://github.com/user-attachments/assets/8ac012c2-69bb-48ac-af0f-d29e690b4dd1)
+
 ![image](https://github.com/user-attachments/assets/7ddcc87c-2f19-4e1d-8aa7-0c0c9179ad0f)
 
 ![image](https://github.com/user-attachments/assets/4d68e2df-71df-4618-b8a3-90bd588a21e3)
